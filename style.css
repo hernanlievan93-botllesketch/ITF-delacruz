@@ -1,0 +1,26 @@
+body{
+    background-image: url('images/lj.jpg');
+    background-size: cover;
+}
+
+.Side-bar {
+    width: 300px;
+    background-color: #353434;
+    color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    height: 100vh; 
+    position: fixed; 
+
+.Side-bar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.Side-bar li {
+    margin: 15px 0;
+    font-size: 16px;
+    line-height: 1.5;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 5px;
+}
